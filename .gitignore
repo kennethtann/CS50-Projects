@@ -1,0 +1,26 @@
+# Compiled C programs
+/hello/hello
+/mario-less/mario
+/cash/cash
+/readability/readability
+/scrabble/scrabble
+/caesar/caesar
+/plurality/plurality
+/runoff/runoff
+/volume/volume
+/filter-less/filter
+/recover/recover
+/inheritance/inheritance
+*.o
+
+# recover output
+/recover/*.jpg
+
+# Python / Flask
+__pycache__/
+*.pyc
+flask_session/
+.env
+
+# macOS
+.DS_Store
